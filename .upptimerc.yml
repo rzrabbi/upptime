@@ -10,6 +10,8 @@ sites:
   - name: "n8n Automation Server (Self-Hosted)"
     url: $N8N_URL
     icon: https://cdn.simpleicons.org/n8n
+  - name: "DSE Analyzer (API)"
+    url: https://api.dse-analyzer.rzrabbi.com/api/v1/health
 
 status-website:
   theme: night
