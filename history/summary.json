@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 291,
-    "timeDay": 243,
-    "timeWeek": 282,
-    "timeMonth": 410,
-    "timeYear": 291,
+    "time": 289,
+    "timeDay": 159,
+    "timeWeek": 256,
+    "timeMonth": 399,
+    "timeYear": 289,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 272,
-    "timeDay": 232,
-    "timeWeek": 262,
-    "timeMonth": 236,
-    "timeYear": 272,
+    "time": 273,
+    "timeDay": 294,
+    "timeWeek": 274,
+    "timeMonth": 240,
+    "timeYear": 273,
     "dailyMinutesDown": {}
   },
   {
@@ -41,16 +41,16 @@
     "icon": "https://cdn.simpleicons.org/n8n",
     "slug": "n8n-automation-server-self-hosted",
     "status": "up",
-    "uptime": "96.53%",
+    "uptime": "96.55%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "96.53%",
-    "time": 780,
-    "timeDay": 789,
-    "timeWeek": 924,
-    "timeMonth": 814,
-    "timeYear": 780,
+    "uptimeYear": "96.55%",
+    "time": 781,
+    "timeDay": 827,
+    "timeWeek": 917,
+    "timeMonth": 815,
+    "timeYear": 781,
     "dailyMinutesDown": {
       "2026-10-11": 431,
       "2026-10-10": 1440,
@@ -58,6 +58,26 @@
       "2026-10-08": 1440,
       "2026-10-07": 1092,
       "2026-10-14": 642
+    }
+  },
+  {
+    "name": "DSE Analyzer (API)",
+    "url": "https://api.dse-analyzer.rzrabbi.com/api/v1/health",
+    "icon": "https://icons.duckduckgo.com/ip3/api.dse-analyzer.rzrabbi.com.ico",
+    "slug": "dse-analyzer-api",
+    "status": "down",
+    "uptime": "61.06%",
+    "uptimeDay": "61.06%",
+    "uptimeWeek": "61.06%",
+    "uptimeMonth": "61.06%",
+    "uptimeYear": "61.06%",
+    "time": 902,
+    "timeDay": 902,
+    "timeWeek": 902,
+    "timeMonth": 902,
+    "timeYear": 902,
+    "dailyMinutesDown": {
+      "2026-12-22": 0
     }
   }
 ]
